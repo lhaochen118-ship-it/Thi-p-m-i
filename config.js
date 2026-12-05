@@ -6,9 +6,10 @@ window.THIEP = {
   graduate: {
     name: "Nhật Long",                 // tên hiển thị trên thiệp
     shortName: "Long",                 // tên gọi trong lời nhắn
-    classOf: "2026",
-    photo: "assets/long-chan-dung.jpg",   // ảnh trong khung vòm
-    photoFull: "assets/long-toan-canh.jpg", // ảnh polaroid
+    cohort: "K22",                     // khóa
+    major: "Computer Science",         // ngành
+    photo: "assets/long-k22-chan-dung.jpg",  // ảnh trong khung vòm (trang bìa)
+    photoFull: "assets/long-k22-toan-canh.jpg", // ảnh trong thư mời
     phone: "0898682979",
   },
 
@@ -20,9 +21,9 @@ window.THIEP = {
   },
 
   event: {
-    date: "2026-11-26",      // YYYY-MM-DD
-    start: "10:30",
-    end: "12:00",
+    date: "2026-12-06",      // YYYY-MM-DD
+    start: "15:00",
+    end: "16:00",
     tz: "+07:00",
     venue: "Giảng đường 1",
     campus: "Trường Đại học Khoa học Tự nhiên – Cơ sở 1",
@@ -30,12 +31,13 @@ window.THIEP = {
     mapUrl: "https://maps.app.goo.gl/XkD8krvVbiMBUw3J6",
   },
 
-  // Tên khách mặc định khi link không có ?to=Tên
+  // Tên khách mặc định khi thiệp không ghi tên người nhận
   defaultGuest: "bạn",
 
+  // {khach} sẽ được thay bằng tên người nhận (hoặc "bạn")
   message: [
     "Sau những năm tháng học tập dưới mái trường Khoa học Tự nhiên, Long sắp chính thức nhận tấm bằng tốt nghiệp.",
-    "Long rất mong bạn đến chung vui và chụp cùng Long thật nhiều tấm ảnh kỷ niệm. Sự hiện diện của bạn là niềm vinh hạnh của Long!",
+    "Long rất mong {khach} đến chung vui và chụp cùng Long thật nhiều tấm ảnh kỷ niệm. Sự hiện diện của {khach} là niềm vinh hạnh của Long!",
   ],
 
   /* 4 bãi đỗ xe. Mỗi bãi: dán link Google Maps vào mapUrl nếu có;

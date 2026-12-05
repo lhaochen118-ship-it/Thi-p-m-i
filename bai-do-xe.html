@@ -181,7 +181,8 @@ h1{margin:0;font:700 40px/1.1 var(--f-serif);color:var(--on-wine);text-wrap:bala
   // Giữ tên khách khi quay lại thiệp; dùng lịch sử nếu vừa đi từ thiệp sang
   var to = new URLSearchParams(location.search).get("to");
   var back = $("back");
-  if (to) back.href = "index.html?to=" + encodeURIComponent(to);
+  back.href = "index.html#dia-diem";
+  if (to) back.href = "index.html?to=" + encodeURIComponent(to) + "#dia-diem";
   back.addEventListener("click", function (e) {
     try {
       if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); }

@@ -1,35 +1,35 @@
 # Thiệp mời Lễ tốt nghiệp – Nhật Long
 
 Thiệp mời online cho Lễ tốt nghiệp của Nhật Long, Trường Đại học Khoa học Tự nhiên – ĐHQG-HCM.
-Thứ Năm 26/11/2026 · 10:30 – 12:00 · Giảng đường 1, 227 Nguyễn Văn Cừ, Phường Chợ Quán, TP.HCM.
+Chủ Nhật 06/12/2026 · 15:00 – 16:00 · Giảng đường 1, 227 Nguyễn Văn Cừ, Phường Chợ Quán, TP.HCM.
 
 ## Các file
 
 | File | Nội dung |
 | --- | --- |
-| `index.html` | Thiệp mời: phong thư dấu sáp → thiệp có ảnh, lời mời, thời gian và đếm ngược, địa điểm (link Google Maps), chỗ gửi xe, liên hệ, pháo hoa và mũ cử nhân |
+| `index.html` | Thiệp mời: phong thư dấu sáp → 6 trang lật ngang (Bìa, Thư mời, Thời gian, Địa điểm, Liên hệ, Hẹn gặp lại). Pháo hoa và mũ cử nhân tự tung ở trang bìa và trang cuối |
+| `tao-thiep.py`, `khach.txt` | Tạo hàng loạt thiệp có tên người nhận |
 | `bai-do-xe.html` | Trang "Xem chỗ gửi xe": danh sách 4 bãi đỗ xe, mỗi bãi có nút chỉ đường Google Maps |
 | `config.js` | **Toàn bộ thông tin trên thiệp.** Chỉ cần sửa file này, cả 2 trang tự cập nhật |
-| `assets/` | Ảnh của Long (đã cắt sẵn), logo trường KHTN (bản xanh và bản trắng) |
+| `assets/` | Ảnh tốt nghiệp của Long (bản cắt dọc cho bìa, bản ngang cho thư mời), logo trường KHTN |
 
-## Gửi thiệp kèm tên người nhận
+## Thiệp riêng cho từng khách
 
-Thêm `?to=Tên` vào cuối đường link, dùng dấu `+` thay cho khoảng trắng:
+1. Ghi tên người nhận vào `khach.txt`, mỗi dòng một tên (ví dụ `Thầy Minh`, `Chị Hà`).
+2. Chạy `python3 tao-thiep.py`.
+3. Mỗi khách có một file `moi-<ten>.html` (ví dụ `moi-thay-minh.html`) ghi sẵn tên trên phong thư,
+   lời mời, lời nhắn và trang cuối. Danh sách tên ↔ file nằm trong `danh-sach-thiep.txt`.
 
-```
-https://<địa-chỉ-thiệp>/?to=Thầy+Minh
-https://<địa-chỉ-thiệp>/?to=Chị+Hà
-```
-
-Phong thư sẽ ghi "Gửi Thầy Minh", lá thư ghi "Thân mời Thầy Minh". Link không có `?to=` thì
-khách được mời tự nhập tên ở ngoài phong thư (không bắt buộc).
+Thiệp không có tên (`index.html`) sẽ gọi khách là "bạn". Sửa `index.html` hoặc `config.js` xong thì chạy lại bước 2.
 
 ## Sửa thông tin
 
 Mở `config.js`:
 
+- `graduate`: tên, `cohort` (khóa, ví dụ K22), `major` (ngành), ảnh, số điện thoại.
+
 - `event`: ngày (`YYYY-MM-DD`), giờ bắt đầu/kết thúc, giảng đường, địa chỉ, `mapUrl` (link Google Maps).
-- `message`: lời nhắn trong thư, mỗi đoạn là một dòng.
+- `message`: lời nhắn trong thư, mỗi đoạn là một dòng. `{khach}` được thay bằng tên người nhận.
 - `parking`: 4 bãi đỗ xe. Mỗi bãi có `name`, `where` (địa chỉ ngắn), `mapUrl` (dán link Google Maps
   của bãi), `vehicles` (ví dụ `["Xe máy", "Ô tô"]`), `note` (giá, giờ mở cửa…). Bãi nào chưa có
   link thì trang hiện số điện thoại của Long để khách hỏi đường.
