@@ -7,7 +7,7 @@ window.THIEP = {
     name: "Nhật Long",                 // tên hiển thị trên thiệp
     shortName: "Long",                 // tên gọi trong lời nhắn
     cohort: "K22",                     // khóa
-    major: "Computer Science",         // ngành
+    major: "Bachelor of Computer Science",         // ngành
     photo: "assets/long-k22-chan-dung.jpg",  // ảnh trong khung vòm (trang bìa)
     photoFull: "assets/long-k22-toan-canh.jpg", // ảnh trong thư mời
     phone: "0898682979",
@@ -37,7 +37,7 @@ window.THIEP = {
   // {khach} sẽ được thay bằng tên người nhận (hoặc "bạn")
   message: [
     "Sau những năm tháng học tập dưới mái trường Khoa học Tự nhiên, Long sắp chính thức nhận tấm bằng tốt nghiệp.",
-    "Long rất mong {khach} đến chung vui và chụp cùng Long thật nhiều tấm ảnh kỷ niệm. Sự hiện diện của {khach} là niềm vinh hạnh của Long!",
+    "Rất mong {khach} đến chung vui và chụp cùng mình thật nhiều tấm ảnh kỷ niệm. Sự hiện diện của {khach} là niềm vinh hạnh của Long!",
   ],
 
   /* 4 bãi đỗ xe. Mỗi bãi: dán link Google Maps vào mapUrl nếu có;
