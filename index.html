@@ -6,7 +6,7 @@
 <meta name="description" content="Thân mời bạn đến dự Lễ tốt nghiệp của Nhật Long — 15:00, Chủ Nhật 06/12/2026 tại Giảng đường 1, Trường ĐH Khoa học Tự nhiên, 227 Nguyễn Văn Cừ.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Graduation – Lễ tốt nghiệp của Nhật Long">
-<meta property="og:description" content="15:00 – 16:00 · Chủ Nhật 06/12/2026 · Giảng đường 1, ĐH Khoa học Tự nhiên – 227 Nguyễn Văn Cừ, TP.HCM">
+<meta property="og:description" content="15:00 – 16:30 · Chủ Nhật 06/12/2026 · Giảng đường 1, ĐH Khoa học Tự nhiên – 227 Nguyễn Văn Cừ, TP.HCM">
 <meta name="theme-color" content="#3d0a14">
 <!-- ARTIFACT:BEGIN -->
 <title>Lễ Tốt Nghiệp của Nhật Long</title>
@@ -106,6 +106,10 @@ a{color:inherit}
 }
 .skip:hover{color:var(--tassel-hi)}
 .cover-inner{display:grid;justify-items:center;gap:18px;text-align:center;width:min(100%,380px)}
+.cover-title{margin:0;display:grid;justify-items:center;gap:2px;font-weight:400}
+.cover-title .ct1{font:600 15px/1.2 var(--f-serif);letter-spacing:.5em;padding-left:.5em;text-transform:uppercase;color:var(--tassel-hi)}
+.cover-title .ct1::before,.cover-title .ct1::after{content:"✦";font-size:9px;vertical-align:middle;margin:0 .9em;letter-spacing:0;color:var(--tassel)}
+.cover-title .ct2{font:italic 600 clamp(36px,10.5vw,46px)/1.1 var(--f-serif);letter-spacing:.02em;padding-inline:.1em}
 .cover-to{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:.1em .35em}
 .cover-to .serif-it{font-size:24px;color:var(--on-wine-soft)}
 .cover-to .script{font-size:clamp(46px,13vw,60px);color:var(--on-wine);padding-inline:.12em;overflow-wrap:anywhere}
@@ -267,6 +271,9 @@ a{color:inherit}
 
 /* khung đôi trên nền đỏ */
 .framed{position:relative;padding:34px 22px 30px;text-align:center;display:grid;justify-items:center;gap:12px}
+.when.framed{padding:56px 24px 50px;gap:18px}
+.when .date .day{font-size:104px}
+.when .hours{font-size:36px}
 .framed::before,.framed::after{content:"";position:absolute;pointer-events:none;border:1px solid var(--line)}
 .framed::before{inset:0}
 .framed::after{inset:6px;border-color:var(--line-soft)}
@@ -368,7 +375,7 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
   .portrait{margin-top:12px}
 }
 @media (max-width:380px){
-  .date .day{font-size:72px}
+  .when .date .day{font-size:84px}
   .phone{font-size:32px}
   .letter{padding-inline:18px}
 }
@@ -393,7 +400,7 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
   <div class="stars" id="stars" aria-hidden="true"></div>
   <button class="skip" id="skip" type="button">Xem thiệp ngay →</button>
   <div class="cover-inner">
-    <p class="eyebrow">Thiệp mời · Lễ tốt nghiệp</p>
+    <h2 class="cover-title"><span class="ct1">Thiệp mời</span><span class="ct2 foil">Lễ Tốt Nghiệp</span></h2>
     <p class="cover-to" id="cover-title"><span class="serif-it">Gửi</span><span class="script" id="cover-guest">bạn</span></p>
     <div class="env" id="env">
       <div class="env-back"></div>

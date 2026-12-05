@@ -23,7 +23,7 @@ window.THIEP = {
   event: {
     date: "2026-12-06",      // YYYY-MM-DD
     start: "15:00",
-    end: "16:00",
+    end: "16:30",
     tz: "+07:00",
     venue: "Giảng đường 1",
     campus: "Trường Đại học Khoa học Tự nhiên – Cơ sở 1",

@@ -1,7 +1,7 @@
 # Thiệp mời Lễ tốt nghiệp – Nhật Long
 
 Thiệp mời online cho Lễ tốt nghiệp của Nhật Long, Trường Đại học Khoa học Tự nhiên – ĐHQG-HCM.
-Chủ Nhật 06/12/2026 · 15:00 – 16:00 · Giảng đường 1, 227 Nguyễn Văn Cừ, Phường Chợ Quán, TP.HCM.
+Chủ Nhật 06/12/2026 · 15:00 – 16:30 · Giảng đường 1, 227 Nguyễn Văn Cừ, Phường Chợ Quán, TP.HCM.
 
 ## Các file
 
