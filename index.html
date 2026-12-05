@@ -809,7 +809,7 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
     dotBtns.forEach(function (b, k) { b.setAttribute("aria-current", k === i ? "true" : "false"); });
     $("prev").disabled = i === 0;
     $("next").disabled = i === slides.length - 1;
-    try { history.replaceState(null, "", "#" + slides[i].id); } catch (e) {}
+    try { history.replaceState(null, "", location.pathname + location.search + "#" + slides[i].id); } catch (e) {}
     // Tung mũ tự động khi tới trang bìa hoặc trang cuối
     if (opened && (i === 0 || i === slides.length - 1) && Date.now() - lastFx > 2500) { lastFx = Date.now(); fx.celebrate(); }
   }

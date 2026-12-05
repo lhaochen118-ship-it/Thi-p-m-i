@@ -17,10 +17,11 @@ Chủ Nhật 06/12/2026 · 15:00 – 16:00 · Giảng đường 1, 227 Nguyễn 
 
 1. Ghi tên người nhận vào `khach.txt`, mỗi dòng một tên (ví dụ `Thầy Minh`, `Chị Hà`).
 2. Chạy `python3 tao-thiep.py`.
-3. Mỗi khách có một file `moi-<ten>.html` (ví dụ `moi-thay-minh.html`) ghi sẵn tên trên phong thư,
-   lời mời, lời nhắn và trang cuối. Danh sách tên ↔ file nằm trong `danh-sach-thiep.txt`.
+3. Mỗi khách có một thư mục riêng, link có tên người đó:
+   `https://lhaochen118-ship-it.github.io/nhatlong-graduation/thay-minh/`.
+   Danh sách tên ↔ link nằm trong `danh-sach-thiep.txt`.
 
-Thiệp không có tên (`index.html`) sẽ gọi khách là "bạn". Sửa `index.html` hoặc `config.js` xong thì chạy lại bước 2.
+Link gốc (không có tên) gọi khách là "bạn". Sửa `index.html` hoặc `config.js` xong thì chạy lại bước 2.
 
 ## Sửa thông tin
 
@@ -41,4 +42,4 @@ Mở `index.html` bằng trình duyệt là xem được. Muốn phong thư hi�
 ## Đưa lên mạng bằng GitHub Pages
 
 Repo → **Settings → Pages** → *Source: Deploy from a branch* → chọn nhánh chứa thiệp, thư mục `/ (root)` → **Save**.
-Sau khoảng 1 phút thiệp có địa chỉ dạng `https://<tên-tài-khoản>.github.io/Thi-p-m-i/`.
+Sau khoảng 1 phút thiệp có địa chỉ dạng `https://lhaochen118-ship-it.github.io/nhatlong-graduation/`.
