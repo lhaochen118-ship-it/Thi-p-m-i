@@ -579,7 +579,7 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
 <canvas id="fx" aria-hidden="true"></canvas>
 
 <script>window.GUEST = "Trần Lợi";</script>
-<script src="config.js"></script>
+<script src="config.js?v=3"></script>
 <script>
 (function () {
   "use strict";
@@ -720,7 +720,8 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
     }
     $("count").hidden = true;
     var m = $("count-msg"); m.hidden = false;
-    m.textContent = now < tEnd ? "Buổi lễ đang diễn ra — hẹn gặp " + shown + " ở " + (E.venue || "buổi lễ") + "!" : "Buổi lễ đã diễn ra. Cảm ơn " + shown + " đã luôn đồng hành cùng " + (G.shortName || name) + "!";
+    var X = window.XUNG, kh = X ? X.ban : shown, me = X ? X.toi : (G.shortName || name);
+    m.textContent = now < tEnd ? "Buổi lễ đang diễn ra — hẹn gặp " + kh + " ở " + (E.venue || "buổi lễ") + "!" : "Buổi lễ đã diễn ra. Cảm ơn " + kh + " đã luôn đồng hành cùng " + me + "!";
     clearInterval(timer);
   }
   var timer = setInterval(tick, 1000); tick();

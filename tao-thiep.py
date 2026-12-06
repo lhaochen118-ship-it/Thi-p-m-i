@@ -13,7 +13,7 @@ import pathlib, re, unicodedata, json
 root = pathlib.Path(__file__).parent
 rows = [[x.strip() for x in l.split("|")] for l in (root / "khach.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
 page = (root / "index.html").read_text(encoding="utf-8")
-anchor = '<script src="config.js"></script>'
+anchor = '<script src="config.js?v=3"></script>'
 assert anchor in page
 SITE = "https://lhaochen118-ship-it.github.io/nhatlong-graduation/"
 MARK = "<!-- thiep-khach -->"
