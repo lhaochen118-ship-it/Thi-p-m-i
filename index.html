@@ -695,9 +695,12 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
   var msg = $("msg");
   (C.message || []).forEach(function (t, i) {
     var p = document.createElement("p");
-    p.textContent = t.replace(/\{khach\}/g, i === 0 && /^\{khach\}/.test(t) ? cap(shown) : shown);
+    var X = window.XUNG, k = X ? X.ban : shown;
+    t = t.replace(/\{toi\}/g, X ? X.toi : "mình").replace(/\{ten\}/g, X ? X.toi : (G.shortName || "Long"));
+    p.textContent = cap(t.replace(/\{khach\}/g, k));
     msg.appendChild(p);
   });
+  if (window.XUNG) document.querySelector(".sign span").textContent = "Thương " + window.XUNG.ban + ",";
   if (guest) document.title = "Thiệp mời " + guest + " · Lễ tốt nghiệp của " + name;
 
   /* ---------- Đếm ngược ---------- */

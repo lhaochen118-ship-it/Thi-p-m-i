@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Tạo thiệp riêng cho từng khách.
 
-Ghi mỗi tên một dòng vào khach.txt (ví dụ: Thầy Minh), rồi chạy:
+Ghi mỗi tên một dòng vào khach.txt (ví dụ: Thầy Minh). Người thân thì ghi kèm xưng hô
+"tên | tôi | người nhận", ví dụ: Mẹ Hoa | con | mẹ. Rồi chạy:
     python3 tao-thiep.py
 Mỗi khách có một thư mục riêng, ví dụ thay-minh/index.html, nên link là
     https://lhaochen118-ship-it.github.io/nhatlong-graduation/thay-minh/
@@ -10,7 +11,7 @@ Danh sách file nằm trong danh-sach-thiep.txt. Sửa index.html hoặc config.
 import pathlib, re, unicodedata, json
 
 root = pathlib.Path(__file__).parent
-names = [l.strip() for l in (root / "khach.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+rows = [[x.strip() for x in l.split("|")] for l in (root / "khach.txt").read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
 page = (root / "index.html").read_text(encoding="utf-8")
 anchor = '<script src="config.js"></script>'
 assert anchor in page
@@ -30,14 +31,18 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-") or "khach"
 
 lines, used = [], set()
-for n in names:
+for row in rows:
+    n = row[0]
+    xung = {"toi": row[1], "ban": row[2]} if len(row) >= 3 else None
     base = slug(n)
     if base in ("assets", "index"): base = "khach-" + base
     f = base; i = 2
     while f in used:
         f = f"{base}-{i}"; i += 1
     used.add(f)
-    inject = "<script>window.GUEST = " + json.dumps(n, ensure_ascii=False).replace("</", "<\\/") + ";</script>\n" + anchor
+    js = "window.GUEST = " + json.dumps(n, ensure_ascii=False) + ";"
+    if xung: js += " window.XUNG = " + json.dumps(xung, ensure_ascii=False) + ";"
+    inject = "<script>" + js.replace("</", "<\\/") + "</script>\n" + anchor
     (root / f).mkdir(exist_ok=True)
     html = page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + MARK + '<base href="../">', 1).replace(anchor, inject)
     (root / f / "index.html").write_text(html, encoding="utf-8")

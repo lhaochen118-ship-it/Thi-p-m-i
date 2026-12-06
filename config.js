@@ -34,10 +34,11 @@ window.THIEP = {
   // Tên khách mặc định khi thiệp không ghi tên người nhận
   defaultGuest: "bạn",
 
-  // {khach} sẽ được thay bằng tên người nhận (hoặc "bạn")
+  // {khach} = tên người nhận (hoặc "bạn"); {toi} = "mình"; {ten} = "Long".
+  // Với người thân (khach.txt ghi "Mẹ Hoa | con | mẹ"): {khach} = "mẹ", {toi} và {ten} = "con".
   message: [
-    "Sau những năm tháng học tập dưới mái trường Khoa học Tự nhiên, Long sắp chính thức nhận tấm bằng tốt nghiệp.",
-    "Rất mong {khach} đến chung vui và chụp cùng mình thật nhiều tấm ảnh kỷ niệm. Sự hiện diện của {khach} là niềm vinh hạnh của Long!",
+    "Sau những năm tháng học tập dưới mái trường Khoa học Tự nhiên, {ten} sắp chính thức nhận tấm bằng tốt nghiệp.",
+    "Rất mong {khach} đến chung vui và chụp cùng {toi} thật nhiều tấm ảnh kỷ niệm. Sự hiện diện của {khach} là niềm vinh hạnh của {ten}!",
   ],
 
   /* 4 bãi đỗ xe. Mỗi bãi: dán link Google Maps vào mapUrl nếu có;
