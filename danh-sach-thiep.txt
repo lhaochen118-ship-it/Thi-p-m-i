@@ -22,3 +22,6 @@ Cát Tường	https://lhaochen118-ship-it.github.io/nhatlong-graduation/cat-tuon
 Minh Hoàng	https://lhaochen118-ship-it.github.io/nhatlong-graduation/minh-hoang/
 Thảo My	https://lhaochen118-ship-it.github.io/nhatlong-graduation/thao-my/
 Nhật Trường	https://lhaochen118-ship-it.github.io/nhatlong-graduation/nhat-truong/
+Vân Châu	https://lhaochen118-ship-it.github.io/nhatlong-graduation/van-chau/
+Vĩnh Quyền	https://lhaochen118-ship-it.github.io/nhatlong-graduation/vinh-quyen/
+Khánh Linh	https://lhaochen118-ship-it.github.io/nhatlong-graduation/khanh-linh/
