@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <!-- thiep-khach --><base href="../">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Thân mời bạn đến dự Lễ tốt nghiệp của Nhật Long — 15:00, Chủ Nhật 06/12/2026 tại Giảng đường 1, Trường ĐH Khoa học Tự nhiên, 227 Nguyễn Văn Cừ.">
+<meta name="description" content="Thân mời cô đến dự Lễ tốt nghiệp của Nhật Long — 15:00, Chủ Nhật 06/12/2026 tại Giảng đường 1, Trường ĐH Khoa học Tự nhiên, 227 Nguyễn Văn Cừ.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Graduation – Lễ tốt nghiệp của Nhật Long">
 <meta property="og:description" content="15:00 – 16:30 · Chủ Nhật 06/12/2026 · Giảng đường 1, ĐH Khoa học Tự nhiên – 227 Nguyễn Văn Cừ, TP.HCM">
@@ -402,7 +402,7 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
   <button class="skip" id="skip" type="button">Xem thiệp ngay →</button>
   <div class="cover-inner">
     <h2 class="cover-title"><span class="ct1">Thiệp mời</span><span class="ct2 foil">Lễ Tốt Nghiệp</span></h2>
-    <p class="cover-to" id="cover-title"><span class="serif-it">Gửi</span><span class="script" id="cover-guest">bạn</span></p>
+    <p class="cover-to" id="cover-title"><span class="serif-it">Gửi</span><span class="script" id="cover-guest">cô</span></p>
     <div class="env" id="env">
       <div class="env-back"></div>
       <div class="env-letter"><span class="script">Graduation</span><small>Nhật Long · 06.12.2026</small></div>
@@ -468,7 +468,7 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
           <figcaption>K22 · HCMUS</figcaption>
         </figure>
         <p class="eyebrow ink">Thân mời</p>
-        <h2 class="guest script" id="letter-guest">Bạn</h2>
+        <h2 class="guest script" id="letter-guest">Cô</h2>
         <p class="lead">đến tham dự lễ tốt nghiệp của <strong id="lead-name">Nhật Long</strong></p>
         <div class="rule" aria-hidden="true"></div>
         <div class="msg" id="msg"></div>
@@ -559,7 +559,7 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
           </svg>
         </div>
         <p class="bye-top rise d2">Hẹn gặp</p>
-        <p class="bye-name script foil rise d3" id="bye-guest">bạn</p>
+        <p class="bye-name script foil rise d3" id="bye-guest">cô</p>
         <p class="bye rise d4">tại buổi lễ tốt nghiệp của <span id="bye-name">Nhật Long</span>!</p>
         <button class="btn ghost rise d5" id="restart" type="button">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/></svg>
@@ -690,7 +690,7 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
   var qs = new URLSearchParams(location.search);
   var guest = String(window.GUEST || qs.get("to") || "").replace(/\s+/g, " ").trim().slice(0, 40);
   var cap = function (s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; };
-  var shown = guest || C.defaultGuest || "bạn";
+  var shown = window.XUNG ? window.XUNG.ban : (guest || C.defaultGuest || "bạn");
   $("cover-guest").textContent = shown;
   $("letter-guest").textContent = cap(shown);
   $("bye-guest").textContent = cap(shown);

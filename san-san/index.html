@@ -690,7 +690,7 @@ html.reveal .slide.on .rise{animation:rise .9s cubic-bezier(.2,.75,.2,1) both}
   var qs = new URLSearchParams(location.search);
   var guest = String(window.GUEST || qs.get("to") || "").replace(/\s+/g, " ").trim().slice(0, 40);
   var cap = function (s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; };
-  var shown = guest || C.defaultGuest || "bạn";
+  var shown = window.XUNG ? window.XUNG.ban : (guest || C.defaultGuest || "bạn");
   $("cover-guest").textContent = shown;
   $("letter-guest").textContent = cap(shown);
   $("bye-guest").textContent = cap(shown);
