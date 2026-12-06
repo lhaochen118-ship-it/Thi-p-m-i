@@ -45,6 +45,12 @@ for row in rows:
     inject = "<script>" + js.replace("</", "<\\/") + "</script>\n" + anchor
     (root / f).mkdir(exist_ok=True)
     html = page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + MARK + '<base href="../">', 1).replace(anchor, inject)
+    if xung:  # người thân: thay sẵn mọi chữ "bạn"/"mình" mặc định trong trang
+        b = xung["ban"]
+        html = (html.replace("Thân mời bạn", "Thân mời " + b)
+                    .replace('id="cover-guest">bạn<', 'id="cover-guest">' + b + '<')
+                    .replace('id="letter-guest">Bạn<', 'id="letter-guest">' + b[:1].upper() + b[1:] + '<')
+                    .replace('id="bye-guest">bạn<', 'id="bye-guest">' + b + '<'))
     (root / f / "index.html").write_text(html, encoding="utf-8")
     lines.append(f"{n}\t{SITE}{f}/")
 
